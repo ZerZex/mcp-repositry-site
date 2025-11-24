@@ -2,7 +2,7 @@
   {
     "name": "GitHub Copilot (Cloud)",
     "id": "github-copilot-cloud",
-    "type": "remote",
+    "type": "http",
     "url": "https://api.githubcopilot.com/mcp/",
     "install": {
       "vscode": "https://vscode.dev/redirect/mcp/install?name=github&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.githubcopilot.com%2Fmcp%2F%22%7D"
