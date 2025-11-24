@@ -5,8 +5,18 @@
     "type": "remote",
     "url": "https://api.githubcopilot.com/mcp/",
     "install": {
-      "vscode": "https://insiders.vscode.dev/redirect/mcp/install?name=github&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.githubcopilot.com%2Fmcp%2F%22%7D"
+      "vscode": "https://vscode.dev/redirect/mcp/install?name=github&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.githubcopilot.com%2Fmcp%2F%22%7D"
     },
     "description": "GitHub Copilot (Cloud) MCP endpoint (remote)"
+  },
+  {
+    "name": "Dynatrace",
+    "id": "dynatrace",
+    "type": "http",
+    "url": "https://api.dynatrace.com/mcp/",
+    "install": {
+      "vscode": "https://vscode.dev/redirect/mcp/install?name=dynatrace&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.dynatrace.com%2Fmcp%2F%22%7D"
+    },
+    "description": "Dynatrace MCP endpoint for monitoring and observability"
   }
 ]
