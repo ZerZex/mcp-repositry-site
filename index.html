@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MCP Registry — GitHub Cloud</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <h1>MCP Registry</h1>
+    <p>This registry contains a single MCP entry: GitHub Copilot (Cloud).</p>
+    <section id="entry"></section>
+    <footer>
+      <p>Deploy to Azure Static Web Apps or Azure Storage static website.</p>
+    </footer>
+  </main>
+  <script>
+    async function load() {
+      try {
+        const res = await fetch('registry.json', {cache: 'no-store'});
+        const data = await res.json();
+        const entry = data[0];
+        const container = document.getElementById('entry');
+        container.innerHTML = `
+          <h2>${entry.name}</h2>
+          <p><strong>ID:</strong> ${entry.id}</p>
+          <p><strong>Type:</strong> ${entry.type}</p>
+          <p><strong>URL:</strong> <a href="${entry.url}" target="_blank" rel="noopener">${entry.url}</a></p>
+          <p>${entry.description}</p>
+          <p><a href="${entry.install?.vscode}" target="_blank" rel="noopener">Install in VS Code</a></p>
+        `;
+      } catch (e) {
+        document.getElementById('entry').textContent = 'Failed to load registry.json';
+      }
+    }
+    load();
+  </script>
+</body>
+</html>
